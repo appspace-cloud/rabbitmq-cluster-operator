@@ -1,0 +1,3 @@
+docs/*.tgz
+*.tgz
+.DS_Store

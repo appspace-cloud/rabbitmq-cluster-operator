@@ -1,0 +1,25 @@
+operator:
+  image:
+    registry: ghcr.io
+    repository: rabbitmq/cluster-operator
+    tag: ""
+    pullPolicy: IfNotPresent
+  replicas: 1
+  resources:
+    requests:
+      cpu: 100m
+      memory: 128Mi
+    limits:
+      cpu: 200m
+      memory: 256Mi
+  watchAllNamespaces: true
+  watchNamespaces: []
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+  extraEnv: []
+
+serviceAccount:
+  name: ""
+
+namespace: rabbitmq-system
