@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RabbitMQ Cluster Operator — Helm Chart Repository</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 800px;
+            width: 100%;
+            padding: 40px;
+            animation: fadeIn 0.5s ease-in;
+        }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .header { text-align: center; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #f0f0f0; }
+        .header h1 { color: #ea580c; font-size: 2.2em; margin-bottom: 10px; font-weight: 700; }
+        .header p { color: #666; font-size: 1.1em; }
+        .badge { display: inline-block; background: #ea580c; color: white; padding: 5px 12px; border-radius: 20px; font-size: 0.85em; font-weight: 600; margin: 5px; }
+        .section { margin-bottom: 25px; }
+        .section h2 { color: #333; margin-bottom: 12px; font-size: 1.3em; }
+        .code-block { background: #1e1e1e; color: #d4d4d4; padding: 14px 18px; border-radius: 6px; font-family: 'Monaco','Menlo','Ubuntu Mono',monospace; font-size: 0.88em; line-height: 1.7; margin: 8px 0; overflow-x: auto; }
+        .info-box { background: #fff7ed; border-left: 4px solid #f97316; padding: 14px; border-radius: 6px; margin: 15px 0; font-size: 0.95em; }
+        .info-box strong { color: #c2410c; }
+        .links { margin-top: 25px; text-align: center; padding-top: 20px; border-top: 2px solid #f0f0f0; }
+        .links a { color: #ea580c; text-decoration: none; margin: 0 15px; font-weight: 600; }
+        .links a:hover { text-decoration: underline; }
+        .footer { text-align: center; margin-top: 20px; color: #999; font-size: 0.88em; }
+        ul { margin-left: 20px; margin-top: 8px; line-height: 1.8; color: #555; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🐰 RabbitMQ Cluster Operator</h1>
+            <p>Helm Chart Repository</p>
+            <div style="margin-top:15px">
+                <span class="badge">Helm 3.8+</span>
+                <span class="badge">Operator v2.21.0</span>
+                <span class="badge">No Bitnami</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>About</h2>
+            <p style="color:#555;line-height:1.8">
+                Helm chart for the <strong>official RabbitMQ Cluster Operator</strong>
+                from <a href="https://github.com/rabbitmq/cluster-operator" style="color:#ea580c">github.com/rabbitmq/cluster-operator</a>.
+                No Bitnami dependency. Chart version tracks the operator version.
+            </p>
+            <ul>
+                <li>Uses <code>ghcr.io/rabbitmq/cluster-operator</code> official image</li>
+                <li>Installs in <code>rabbitmq-system</code> namespace</li>
+                <li>CRD: <code>rabbitmqclusters.rabbitmq.com</code></li>
+                <li>Configurable image, replicas and resources via values</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>📦 Installation</h2>
+            <p style="color:#555;margin-bottom:8px">Add the repository:</p>
+            <div class="code-block">helm repo add appspace-rabbitmq https://appspace-cloud.github.io/rabbitmq-cluster-operator<br>helm repo update</div>
+            <p style="color:#555;margin:12px 0 8px">Install the operator:</p>
+            <div class="code-block">helm install rabbitmq-cluster-operator appspace-rabbitmq/rabbitmq-cluster-operator \<br>&nbsp;&nbsp;--namespace rabbitmq-system --create-namespace</div>
+        </div>
+
+        <div class="info-box">
+            <strong>📋 Repository URL:</strong><br>
+            <code>https://appspace-cloud.github.io/rabbitmq-cluster-operator</code>
+        </div>
+
+        <div class="info-box">
+            <strong>🔍 Search available versions:</strong><br>
+            <code>helm search repo appspace-rabbitmq --versions</code>
+        </div>
+
+        <div class="links">
+            <a href="https://github.com/appspace-cloud/rabbitmq-cluster-operator" target="_blank">GitHub Repository</a>
+            <a href="index.yaml" target="_blank">Chart Index</a>
+            <a href="https://github.com/rabbitmq/cluster-operator" target="_blank">Upstream Operator</a>
+        </div>
+
+        <div class="footer">
+            <p>Maintained by AppSpace Cloud Team</p>
+            <p style="margin-top:5px">Copyright © AppSpace. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
