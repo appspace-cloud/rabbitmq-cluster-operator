@@ -1,0 +1,24 @@
+apiVersion: v1
+entries:
+  rabbitmq-cluster-operator:
+  - apiVersion: v2
+    appVersion: 2.21.0
+    created: "2026-05-20T10:42:45.833541512Z"
+    description: Helm chart for the official RabbitMQ Cluster Operator
+    digest: a0bcf61fe7be916600f461212c0873dea256c9111d869d9a9217c57e158d612c
+    home: https://github.com/rabbitmq/cluster-operator
+    keywords:
+    - rabbitmq
+    - operator
+    - messaging
+    maintainers:
+    - name: AppSpace Cloud Team
+    name: rabbitmq-cluster-operator
+    sources:
+    - https://github.com/rabbitmq/cluster-operator/releases/tag/v2.21.0
+    - https://github.com/appspace-cloud/rabbitmq-cluster-operator
+    type: application
+    urls:
+    - https://appspace-cloud.github.io/rabbitmq-cluster-operator/rabbitmq-cluster-operator-2.21.0.tgz
+    version: 2.21.0
+generated: "2026-05-20T10:42:45.831315523Z"
